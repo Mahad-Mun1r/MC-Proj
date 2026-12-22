@@ -1,0 +1,36 @@
+name: factory_tracker
+description: "Factory Departmental Expense & Revenue Tracker - offline-first Flutter app (Mobile Computing semester project)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Local relational database (SQLite) - fully offline, no cloud.
+  sqflite: ^2.3.0
+  # Lightweight state management (ChangeNotifier).
+  provider: ^6.1.1
+  # Currency / date formatting.
+  intl: ^0.20.0
+  # Building the database file path.
+  path: ^1.8.3
+  # App-private documents directory for saving PDFs (no storage permission needed).
+  path_provider: ^2.1.1
+  # PDF document generation.
+  pdf: ^3.10.7
+  # PDF preview / print / share sheet.
+  printing: ^5.12.0 # 5.x uses package:flutter/material like this app (6.x needs material_ui)
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: '>=3.0.0 <7.0.0'
+
+flutter:
+  uses-material-design: true
